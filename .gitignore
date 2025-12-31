@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+storage/
+state/
+output/
+*.session
+.env
